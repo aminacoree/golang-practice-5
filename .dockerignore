@@ -1,0 +1,6 @@
+.git
+.gitignore
+.env
+Dockerfile
+docker-compose.yaml
+Practice 5.pdf
